@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280" role="img" aria-label="House with magnifying glass conversion illustration">
+  <!-- Cloud -->
+  <path d="M70 95 Q85 70 115 80 Q135 65 160 85 Q185 85 185 105 L65 105 Z" fill="#e0f2fe"/>
+  <!-- House -->
+  <polygon points="60,150 175,85 290,150" fill="#60a5fa" stroke="#1e293b" stroke-width="2.5"/>
+  <rect x="80" y="150" width="190" height="100" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- Windows grid -->
+  <rect x="98" y="172" width="44" height="58" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <line x1="120" y1="172" x2="120" y2="230" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="98" y1="201" x2="142" y2="201" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="162" y="172" width="44" height="58" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <!-- Magnifying glass -->
+  <circle cx="248" cy="175" r="46" fill="#ffffff" fill-opacity="0.7" stroke="#334155" stroke-width="6"/>
+  <circle cx="248" cy="175" r="36" fill="none" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="243" y="221" width="10" height="52" rx="5" fill="#1e293b"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280" role="img" aria-label="Digital mastery upward growth illustration">
+  <rect x="10" y="10" width="400" height="260" rx="12" fill="#f8fafc" stroke="#facc15" stroke-width="3"/>
+  <!-- Subtle gear -->
+  <circle cx="95" cy="95" r="34" fill="none" stroke="#e2e8f0" stroke-width="10" stroke-dasharray="12 8"/>
+  <circle cx="95" cy="95" r="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <!-- Plant -->
+  <rect x="42" y="210" width="34" height="36" rx="4" fill="#1e293b"/>
+  <path d="M59 210 C59 175, 35 165, 38 145 C52 150, 62 170, 59 210 Z" fill="#60a5fa"/>
+  <path d="M59 210 C59 175, 85 160, 82 140 C68 145, 58 170, 59 210 Z" fill="#3b82f6"/>
+  <!-- Upward Blue Arrow -->
+  <path d="M90 246 C185 235, 250 170, 295 55" fill="none" stroke="#60a5fa" stroke-width="34" stroke-linecap="round"/>
+  <polygon points="295,28 260,72 325,78" fill="#3b82f6"/>
+  <!-- Person figure -->
+  <circle cx="315" cy="86" r="14" fill="#1e293b"/>
+  <path d="M298 106 L332 106 L342 175 L312 175 L302 246 L284 246 L295 168 Z" fill="#1e293b"/>
+  <path d="M322 175 L348 246 L364 246 L336 168 Z" fill="#334155"/>
+  <!-- Checkmark badge -->
+  <circle cx="352" cy="96" r="14" fill="#dbeafe"/>
+  <path d="M346 96 L350 100 L359 91" fill="none" stroke="#0078ff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

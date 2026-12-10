@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" role="img" aria-label="Pharma partner testimonial video thumbnail">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" rx="14" fill="url(#bgGrad)"/>
+  <!-- Suit & Portrait silhouette -->
+  <circle cx="200" cy="105" r="42" fill="#cbd5e1"/>
+  <path d="M120 280 C120 205, 155 170, 200 170 C245 170, 280 205, 280 280 Z" fill="#1e293b"/>
+  <polygon points="185,170 200,215 215,170" fill="#ffffff"/>
+  <polygon points="196,178 200,228 204,178" fill="#0078ff"/>
+  <!-- Play Button -->
+  <circle cx="200" cy="140" r="28" fill="#ffffff" fill-opacity="0.92"/>
+  <polygon points="193,127 193,153 215,140" fill="#0f172a"/>
+</svg>
