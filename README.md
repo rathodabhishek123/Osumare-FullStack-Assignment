@@ -1,3 +1,4 @@
+```markdown
 # Osumare Marketing Solutions | Full Stack Developer Intern Assignment
 
 This repository contains both the **Frontend** and **Backend** assignments completed for the Full Stack Developer Intern position at **Osumare Marketing Solutions Pvt. Ltd.**
@@ -11,7 +12,7 @@ The project includes a responsive real estate landing page developed using HTML,
 ```text
 Osumare-FullStack-Assignment/
 │
-├── frontend/                      
+├── osumare-frontend-landing-page/
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
@@ -20,7 +21,7 @@ Osumare-FullStack-Assignment/
 │   ├── assets/
 │   └── README.md
 │
-├── backend/                       
+├── osumare-backend-tasks-api/
 │   ├── data/
 │   │   └── tasksStore.js
 │   ├── middleware/
@@ -36,6 +37,7 @@ Osumare-FullStack-Assignment/
 │   └── README.md
 │
 └── README.md
+
 ```
 
 ---
@@ -48,26 +50,26 @@ A responsive real estate landing page developed based on the provided Figma desi
 
 ### Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- SVG Illustrations
+* HTML5
+* CSS3
+* JavaScript
+* SVG Illustrations
 
 ### Key Features
 
-- **Responsive Design:** Adapts to desktop, tablet (up to 992px), and mobile (up to 640px) screen sizes.
-- **Performance Optimization:** Uses lightweight local SVG illustrations and lazy loading for below-the-fold images.
-- **Accessibility:** Includes semantic HTML landmarks, skip-to-content navigation, keyboard focus styles, and ARIA attributes.
-- **FAQ Accordion:** Interactive frequently asked questions section.
-- **Testimonial Slider:** Displays customer testimonials with interactive navigation.
-- **Contact Form:** Includes client-side form validation.
-- **Clean UI:** Organized layout with reusable CSS styling and interactive elements.
+* **Responsive Design:** Adapts to desktop, tablet (up to 992px), and mobile (up to 640px) screen sizes.
+* **Performance Optimization:** Uses lightweight local SVG illustrations and lazy loading for below-the-fold images.
+* **Accessibility:** Includes semantic HTML landmarks, skip-to-content navigation, keyboard focus styles, and ARIA attributes.
+* **FAQ Accordion:** Interactive frequently asked questions section.
+* **Testimonial Slider:** Displays customer testimonials with interactive navigation.
+* **Contact Form:** Includes client-side form validation.
+* **Clean UI:** Organized layout with reusable CSS styling and interactive elements.
 
 ### How to Run the Frontend
 
 **Option 1: Open directly**
 
-1. Open the `frontend` folder.
+1. Open the `osumare-frontend-landing-page` folder.
 2. Double-click `index.html`.
 3. The landing page will open in your browser.
 
@@ -76,8 +78,9 @@ A responsive real estate landing page developed based on the provided Figma desi
 Open the terminal inside the frontend folder and execute:
 
 ```bash
-cd frontend
+cd osumare-frontend-landing-page
 npx serve .
+
 ```
 
 Open the local URL displayed in the terminal.
@@ -94,32 +97,32 @@ The application uses an in-memory data store, so no external database is require
 
 ### Technologies Used
 
-- Node.js
-- Express.js
-- JavaScript
-- REST API
-- Postman
+* Node.js
+* Express.js
+* JavaScript
+* REST API
+* Postman
 
 ### Key Features
 
-- **Create Tasks:** Add new tasks with title and description.
-- **Get All Tasks:** Retrieve all available tasks.
-- **Get Task by ID:** Retrieve an individual task using its ID.
-- **Update Tasks:** Modify existing task details.
-- **Delete Tasks:** Remove tasks from the collection.
-- **Input Validation:** Validates required fields such as title and description.
-- **Error Handling:** Handles invalid requests and missing resources.
-- **Filtering:** Filter tasks by status and priority.
-- **Search:** Search tasks using supported search parameters.
-- **Sorting:** Sort tasks using supported fields and order.
-- **Pagination:** Retrieve tasks page by page.
-- **Authentication:** Token-based login using demo credentials.
-- **Authorization:** Restricts write operations based on user roles. Admin access is required for deleting tasks.
+* **Create Tasks:** Add new tasks with title and description.
+* **Get All Tasks:** Retrieve all available tasks.
+* **Get Task by ID:** Retrieve an individual task using its ID.
+* **Update Tasks:** Modify existing task details.
+* **Delete Tasks:** Remove tasks from the collection.
+* **Input Validation:** Validates required fields such as title and description.
+* **Error Handling:** Handles invalid requests and missing resources.
+* **Filtering:** Filter tasks by status and priority.
+* **Search:** Search tasks using supported search parameters.
+* **Sorting:** Sort tasks using supported fields and order.
+* **Pagination:** Retrieve tasks page by page.
+* **Authentication:** Token-based login using demo credentials.
+* **Authorization:** Restricts write operations based on user roles. Admin access is required for deleting tasks.
 
 ### API Endpoints
 
 | HTTP Method | Endpoint | Description |
-|---|---|---|
+| --- | --- | --- |
 | GET | `/tasks` | Retrieve all tasks |
 | GET | `/tasks/:id` | Retrieve a task by ID |
 | POST | `/tasks` | Create a new task |
@@ -132,25 +135,29 @@ The application uses an in-memory data store, so no external database is require
 **Step 1: Open the backend folder**
 
 ```bash
-cd backend
+cd osumare-backend-tasks-api
+
 ```
 
 **Step 2: Install dependencies**
 
 ```bash
 npm install
+
 ```
 
 **Step 3: Start the server**
 
 ```bash
 npm start
+
 ```
 
 The server starts at:
 
 ```text
 http://localhost:3000
+
 ```
 
 ---
@@ -160,7 +167,7 @@ http://localhost:3000
 The following credentials are provided for testing the authentication functionality.
 
 | Role | Username | Password | Permissions |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Admin | admin | admin123 | Create, update and delete tasks |
 | User | intern | intern123 | Create and update tasks |
 
@@ -174,6 +181,7 @@ The following credentials are provided for testing the authentication functional
 
 ```bash
 curl http://localhost:3000/tasks
+
 ```
 
 ### 2. Login to Get Bearer Token
@@ -182,6 +190,7 @@ curl http://localhost:3000/tasks
 curl -X POST http://localhost:3000/auth/login \
 -H "Content-Type: application/json" \
 -d '{"username":"admin","password":"admin123"}'
+
 ```
 
 Copy the token returned in the response.
@@ -195,12 +204,14 @@ curl -X POST http://localhost:3000/tasks \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer <YOUR_TOKEN>" \
 -d '{"title":"Review assignment","description":"Test all API endpoints","priority":"high"}'
+
 ```
 
 ### 4. Get a Task by ID
 
 ```bash
 curl http://localhost:3000/tasks/1
+
 ```
 
 ### 5. Update a Task
@@ -210,6 +221,7 @@ curl -X PUT http://localhost:3000/tasks/1 \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer <YOUR_TOKEN>" \
 -d '{"title":"Updated task","description":"Updated task description"}'
+
 ```
 
 ### 6. Delete a Task
@@ -219,6 +231,7 @@ Use an Admin Bearer token.
 ```bash
 curl -X DELETE http://localhost:3000/tasks/1 \
 -H "Authorization: Bearer <YOUR_TOKEN>"
+
 ```
 
 ---
@@ -231,12 +244,13 @@ Example:
 
 ```text
 GET /tasks?status=pending&priority=high&page=1&limit=5
+
 ```
 
 Supported query parameters:
 
 | Parameter | Purpose |
-|---|---|
+| --- | --- |
 | status | Filter tasks by status |
 | priority | Filter tasks by priority |
 | search | Search tasks |
@@ -249,26 +263,27 @@ Supported query parameters:
 
 ## API Documentation and Testing
 
-The backend folder includes:
+The `osumare-backend-tasks-api` folder includes:
 
-- **API_DOCS.md:** Detailed API documentation with request and response examples.
-- **REPORT.md:** Project approach, implementation details, and algorithm explanation.
-- **postman_collection.json:** Postman collection for testing API endpoints.
+* **API_DOCS.md:** Detailed API documentation with request and response examples.
+* **REPORT.md:** Project approach, implementation details, and algorithm explanation.
+* **postman_collection.json:** Postman collection for testing API endpoints.
 
 ---
 
 ## Important Notes
 
-- The backend uses in-memory storage. Task data is reset when the server restarts.
-- No external database is required.
-- Install backend dependencies using `npm install` before starting the server.
-- Authentication credentials are intended only for demonstration and local testing.
+* The backend uses in-memory storage. Task data is reset when the server restarts.
+* No external database is required.
+* Install backend dependencies using `npm install` before starting the server.
+* Authentication credentials are intended only for demonstration and local testing.
 
 ---
 
 ## GitHub Repository
 
-**Project Repository:**  
+**Project Repository:**
+
 https://github.com/rathodabhishek123/Osumare-FullStack-Assignment
 
 ---
@@ -280,3 +295,7 @@ https://github.com/rathodabhishek123/Osumare-FullStack-Assignment
 Full Stack Developer Intern Assignment
 
 **Osumare Marketing Solutions Pvt. Ltd.**
+
+```
+
+```
